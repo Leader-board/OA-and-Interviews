@@ -313,6 +313,7 @@ What about third-party sites?
 
 * https://www.tradermath.org/ is in theory, a good site, with realistic questions for three major firms and automated scoring. That is, unless you're fine with having one set. The problem is that it's otherwise locked into a paywall, with the cost being $30 for two weeks, and $120 for six months. In my opinion, that's expensive for what it offers. 
 * https://arithmetic.zetamac.com/ is good for skill and foundation building (a score in the 50s should be enough to comfortably pass the Flow Traders test from experience) - however, the questions are not as realistic, and the format is generic (in particular, you only progress after inputting a correct answer)
+* https://z-ax.com/mathgames/ is a free in-browser mental math drill (60-second rounds of addition, subtraction, times tables, division, true/false and find-the-sign, three difficulty levels), no signup. The mixed formats make it a useful complement to Zetamac when you want variety in warm-ups, but like Zetamac it is not a replica of any firm's test. Disclosure: I maintain it.
 
 There are other similar sites that you can find with an internet search. Reddit is another helpful source for advice and tips. 
 
